@@ -1,0 +1,6 @@
+{
+  "name": "Cyber City 3D",
+  "description": "Kelajak shahriga bag‘ishlangan interaktiv 3D veb-sayt: neon osmono‘par binolar, harakatlanuvchi avtomobillar, kun va tun rejimi hamda FPS optimallashtirish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
